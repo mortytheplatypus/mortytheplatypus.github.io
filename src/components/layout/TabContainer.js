@@ -39,7 +39,7 @@ export const TabContainer = () => {
         bgcolor: "transparent"
       }}
     >
-      <Toolbar sx={{ justifyContent: "flex-end", backgroundColor: "transparent" }}>
+      <Toolbar sx={{ justifyContent: "flex-end", "@media (max-width:768px)": { justifyContent: "center" }, backgroundColor: "transparent" }}>
         <Tabs
           value={value}
           onChange={handleChange}
