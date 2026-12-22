@@ -52,8 +52,8 @@
 }
 
 .hello {
-    font-size: 1rem;
-    font-weight: 500;
+    font-size: 1.1rem;
+    font-weight: 600;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -80,7 +80,7 @@
         padding-bottom: 1.25rem;
     }
 
-    .hello, .tabs, .socials {
+    .hello, .tabs {
         width: 100% !important;
         box-sizing: border-box;
     }
@@ -90,26 +90,16 @@
         font-size: 1rem;
     }
 
-    .socials {
-        margin-top: 0.5rem;
-        order: 1;
-    }
-
     .tabs {
         order: 2;
-    }
-
-    .socials img {
-        width: 28px;
-        height: 28px; 
     }
 }
 
 .tabs {
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    width: 60%;
+    width: 80%;
     height: 100%;
 }
 
@@ -121,12 +111,4 @@
 
 .tab:hover {
     color: #000;
-}
-
-.socials {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 20%;
-    height: 100%;
 }

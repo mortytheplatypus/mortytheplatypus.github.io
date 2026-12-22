@@ -34,12 +34,12 @@ export const TabContainer = () => {
       position="static"
       elevation={0}
       sx={{
-        width: { xs: "90%", sm: "80%" },
+        width: "100%",
         borderRadius: 1,
         bgcolor: "transparent"
       }}
     >
-      <Toolbar sx={{ justifyContent: "center", backgroundColor: "transparent" }}>
+      <Toolbar sx={{ justifyContent: "flex-end", backgroundColor: "transparent" }}>
         <Tabs
           value={value}
           onChange={handleChange}
