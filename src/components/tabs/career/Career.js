@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import PropTypes from "prop-types";
 import "./Career.css";
+import { SkillBadge } from "./SkillBadge";
 
 const experienceData = [
   {
@@ -93,84 +94,78 @@ const educationData = [
   },
 ];
 
-const badgeUrl = ([label, color, logo, logoColor = "white"]) => {
-  const text = encodeURIComponent(label.replace(/-/g, "--").replace(/_/g, "__").replace(/ /g, "_"));
-  const logoParams = logo ? `&logo=${encodeURIComponent(logo)}&logoColor=${logoColor}` : "";
-  return `https://img.shields.io/badge/${text}-${color}.svg?style=for-the-badge${logoParams}`;
-};
-
 const skillsData = [
   {
     category: "Languages",
     icon: "code",
     skills: [
-      ["Java", "ED8B00", "openjdk"],
-      ["Go", "00ADD8", "go"],
-      ["Python", "3670A0", "python", "ffdd54"],
-      ["JavaScript", "323330", "javascript", "F7DF1E"],
-      ["TypeScript", "007ACC", "typescript"],
-      ["SQL", "4479A1"],
-      ["C++", "00599C", "c++"],
-      ["Bash", "121011", "gnu-bash"],
+      "Java",
+      "Go",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "C++",
+      "Bash",
     ],
   },
   {
     category: "Frameworks",
     icon: "layers",
     skills: [
-      ["Spring Boot", "6DB33F", "springboot"],
-      ["React", "20232a", "react", "61DAFB"],
-      ["Next.js", "000000", "nextdotjs"],
-      ["Express.js", "404d59", "express", "61DAFB"],
-      ["Flask", "000000", "flask"],
+      "Spring Boot",
+      "React",
+      "Next.js",
+      "Express.js",
+      "Flask",
     ],
   },
   {
     category: "Databases",
     icon: "database",
     skills: [
-      ["MySQL", "4479A1", "mysql"],
-      ["PostgreSQL", "316192", "postgresql"],
-      ["Cassandra", "1287B1", "apachecassandra"],
-      ["MongoDB", "4ea94b", "mongodb"],
-      ["Redis", "DD0031", "redis"],
+      "MySQL",
+      "PostgreSQL",
+      "Cassandra",
+      "MongoDB",
+      "Redis",
     ],
   },
   {
     category: "Infrastructure",
     icon: "server",
     skills: [
-      ["Nginx", "009639", "nginx"],
-      ["Docker", "2496ED", "docker"],
-      ["Kafka", "000000", "apachekafka"],
-      ["RabbitMQ", "FF6600", "rabbitmq"],
-      ["Eureka", "6DB33F"],
-      ["Consul", "F24C53", "consul"],
-      ["Cloudflare R2/CDN", "F38020", "cloudflare"],
+      "Nginx",
+      "Docker",
+      "Kafka",
+      "RabbitMQ",
+      "Eureka",
+      "Consul",
+      "Cloudflare R2/CDN",
     ],
   },
   {
     category: "Tools",
     icon: "tool",
     skills: [
-      ["Git", "F05032", "git"],
-      ["Liquibase", "2962FF", "liquibase"],
-      ["Locust", "3E863D", "locust"],
-      ["Prometheus", "E6522C", "prometheus"],
-      ["Coroot", "2F3A4B"],
-      ["Tailwind CSS", "38B2AC", "tailwind-css"],
-      ["Redux", "593d88", "redux"],
+      "Git",
+      "Liquibase",
+      "Locust",
+      "Prometheus",
+      "Coroot",
+      "Tailwind CSS",
+      "Redux",
     ],
   },
   {
     category: "Communication & Delivery",
     icon: "radio",
     skills: [
-      ["REST", "0F766E"],
-      ["WebSocket/STOMP", "010101"],
-      ["JWT", "000000", "jsonwebtokens"],
-      ["HLS", "5A2D81"],
-      ["RTMP", "B91C1C"],
+      "REST",
+      "WebSocket/STOMP",
+      "JWT",
+      "HLS",
+      "RTMP",
     ],
   },
 ];
@@ -263,9 +258,7 @@ const ExperienceCard = ({ experience, isFeatured = false }) => {
           <div className="tech-stack-box">
             <div className="tech-stack">
               {experience.techStack.map((tech) => (
-                <span key={tech} className="tech-tag">
-                  {tech}
-                </span>
+                <SkillBadge key={tech} name={tech} />
               ))}
             </div>
           </div>
@@ -307,13 +300,7 @@ const SkillCategory = ({ skillCategory, isFeatured = false }) => {
       </div>
       <div className="career-skills-grid">
         {skillCategory.skills.map((skill) => (
-          <img
-            key={skill[0]}
-            src={badgeUrl(skill)}
-            alt={skill[0]}
-            className="skill-badge"
-            loading="lazy"
-          />
+          <SkillBadge key={skill} name={skill} />
         ))}
       </div>
     </div>
