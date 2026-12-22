@@ -84,16 +84,6 @@
   gap: 0.5rem;
 }
 
-.tech-tag {
-  font-size: 0.75rem;
-  font-weight: 500;
-  padding: 0.25rem 0.6rem;
-  background-color: var(--secondary-bg);
-  color: var(--primary-text);
-  border: 1px solid var(--accent-color);
-  border-radius: 6px;
-}
-
 .project-arrow {
   width: 20px;
   height: 20px;

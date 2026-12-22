@@ -42,6 +42,12 @@ const BADGES = {
   "Cloudflare R2": ["F38020", "cloudflare"],
   "Recharts": ["22B5BF"],
   "Angular": ["DD0031", "angular"],
+  "Node.js": ["6DA55F", "node.js"],
+  "MUI": ["0081CB", "mui"],
+  "Supabase": ["3ECF8E", "supabase"],
+  "Oracle 19c": ["F80000"],
+  "PLSQL": ["F80000"],
+  "SSE": ["0F766E"],
 };
 
 const FALLBACK_COLOR = "555555";

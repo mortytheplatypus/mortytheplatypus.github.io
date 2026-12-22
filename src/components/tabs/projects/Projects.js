@@ -1,4 +1,5 @@
 import './Projects.css';
+import { SkillBadge } from '../career/SkillBadge';
 
 const ExternalLinkIcon = () => (
   <svg
@@ -28,7 +29,7 @@ export const Projects = () => {
     {
       title: "JWT Authenticator",
       description: "Registration and JWT session handling, built as a starting point for new web apps.",
-      tech: ["React", "Spring Boot", "Java 17", "PostgreSQL", "JWT"],
+      tech: ["React", "Spring Boot", "PostgreSQL", "JWT"],
       github: "https://github.com/mortytheplatypus/jwt-authenticator",
       type: "Full Stack"
     },
@@ -42,7 +43,7 @@ export const Projects = () => {
     {
       title: "Find My Apartment",
       description: "A comprehensive full-stack platform designed to streamline apartment hunting, allowing users to filter listings by type, location, budget, and facilities.",
-      tech: ["ExpressJS", "NextJS", "PostgreSQL", "Supabase", "TailwindCSS", "MUI"],
+      tech: ["Express.js", "Next.js", "PostgreSQL", "Supabase", "Tailwind CSS", "MUI"],
       github: "https://github.com/mortytheplatypus/find-my-apartment",
       type: "Full Stack"
     },
@@ -77,9 +78,7 @@ export const Projects = () => {
               <p className="project-description">{project.description}</p>
               <div className="tech-stack">
                 {project.tech.map((techTag) => (
-                  <span key={techTag} className="tech-tag">
-                    {techTag}
-                  </span>
+                  <SkillBadge key={techTag} name={techTag} />
                 ))}
               </div>
             </div>

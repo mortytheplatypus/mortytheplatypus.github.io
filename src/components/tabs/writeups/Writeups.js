@@ -18,7 +18,7 @@ export const Writeups = () => {
       description: "Slides from my career talk",
       link: "/career-talk",
       internal: true,
-      tags: ["Career", "Talk"],
+      tags: ["Career", "Suggestions"],
     },
     {
       id: 5,
