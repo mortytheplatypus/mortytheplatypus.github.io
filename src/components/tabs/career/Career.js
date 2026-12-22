@@ -334,7 +334,7 @@ export const Career = () => {
             onClick={() => setActiveTab("experience")}
           >
             <Icon name="briefcase" className="tab-icon" />
-            <span>Work Experience</span>
+            <span>Experience</span>
           </button>
           <button
             className={`tab-button ${
