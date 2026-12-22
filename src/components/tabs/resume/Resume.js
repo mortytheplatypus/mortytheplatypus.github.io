@@ -12,7 +12,7 @@ export default function Resume() {
                     <div className="contact-info">
                         <span>+8801788268495</span> •
                         <span>Dhaka, Bangladesh</span> •
-                        <a href="mailto:alamrubilmaruf412@gmail.com">alamrubilmaruf412@gmail.com</a> •
+                        <a href="mailto:mortytheplatypus@gmail.com">mortytheplatypus@gmail.com</a> •
                         <a href="https://github.com/mortytheplatypus" target="_blank" rel="noreferrer">mortytheplatypus</a>
                     </div>
                 </header>
@@ -27,11 +27,11 @@ export default function Resume() {
                 <section className="resume-section">
                     <h3 className="section-title">Skills</h3>
                     <div className="skills-grid">
-                        <div className="skill-category"><strong>Languages:</strong> Java, Go, Python, JavaScript, TypeScript, SQL, C++, Bash</div>
-                        <div className="skill-category"><strong>Backend:</strong> Spring Boot, Express.js, Flask, REST, WebSocket/STOMP, JWT</div>
-                        <div className="skill-category"><strong>Data/Messaging:</strong> MySQL, PostgreSQL, Cassandra, MongoDB, Redis, Kafka, RabbitMQ</div>
-                        <div className="skill-category"><strong>Infra/Tools:</strong> Docker, Nginx, Cloudflare R2/CDN, HLS, RTMP, Eureka, Consul, Liquibase, Locust, Prometheus, Coroot, Git</div>
-                        <div className="skill-category"><strong>Frontend:</strong> React, Next.js</div>
+                        <div className="skill-category"><strong>Languages:</strong><span className="mono">Java, Go, Python, JavaScript, TypeScript, SQL, C++, Bash</span></div>
+                        <div className="skill-category"><strong>Backend:</strong><span className="mono">Spring Boot, Express.js, Flask, REST, WebSocket/STOMP, JWT</span></div>
+                        <div className="skill-category"><strong>Data/Messaging:</strong><span className="mono">MySQL, PostgreSQL, Cassandra, MongoDB, Redis, Kafka, RabbitMQ</span></div>
+                        <div className="skill-category"><strong>Infra/Tools:</strong><span className="mono">Docker, Nginx, Cloudflare R2/CDN, HLS, RTMP, Eureka, Consul, Liquibase, Locust, Prometheus, Coroot, Git</span></div>
+                        <div className="skill-category"><strong>Frontend:</strong><span className="mono">React, Next.js</span></div>
                     </div>
                 </section>
 
@@ -56,7 +56,7 @@ export default function Resume() {
                             <li><strong>Meeting Features:</strong> Built hosts-only group messaging across the XMPP signaling layer (Prosody), client SDK and web UI, with history replay so late joiners and newly promoted hosts catch up. Also added a picture-in-picture overlay for screen-share video.</li>
                             <li><strong>Usage Billing:</strong> Wrote the billing service that pulls viewer analytics data from Cloudflare Analytics in windows and backfills any window that fails.</li>
                         </ul>
-                        <p className="tech-stack"><strong>Tech Stack:</strong> Java, Spring Boot, Go, Kafka, Cassandra, Redis, RabbitMQ, MySQL, Docker, Cloudflare R2, Locust, Prometheus, Coroot</p>
+                        <p className="tech-stack"><strong>Tech Stack:</strong> <span className="mono">Java, Spring Boot, Go, Kafka, Cassandra, Redis, RabbitMQ, MySQL, Docker, Cloudflare R2, Locust, Prometheus, Coroot</span></p>
                     </div>
 
                     <div className="experience-item">
@@ -68,7 +68,7 @@ export default function Resume() {
                             <span className="date">May 2023 — June 2023</span>
                         </div>
                         <p className="experience-summary">Built a Flask, Angular and PostgreSQL dashboard showing regional and seasonal disease trends in hospital data, broken down by age, gender and location.</p>
-                        <p className="tech-stack"><strong>Tech Stack:</strong> Flask, Angular, PostgreSQL</p>
+                        <p className="tech-stack"><strong>Tech Stack:</strong> <span className="mono">Flask, Angular, PostgreSQL</span></p>
                     </div>
                 </section>
 
