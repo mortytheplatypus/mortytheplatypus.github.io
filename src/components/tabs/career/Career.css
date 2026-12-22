@@ -85,7 +85,8 @@
 }
 
 .tab-icon {
-  font-size: 1.3rem;
+  width: 1.3rem;
+  height: 1.3rem;
   transition: transform 0.3s ease;
 }
 
@@ -428,7 +429,7 @@
 /* Skills Tab Styles */
 .skills-timeline {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
   padding: 0;
 }
@@ -461,7 +462,9 @@
 }
 
 .category-icon {
-  font-size: 1.15rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  color: #343a40;
   padding: 0.4rem;
   border-radius: 8px;
   background: rgba(248, 249, 250, 0.8);
@@ -559,7 +562,8 @@
   }
 
   .tab-icon {
-    font-size: 1.1rem;
+    width: 1.1rem;
+    height: 1.1rem;
   }
   
   .section-header {
@@ -667,7 +671,8 @@
   }
 
   .tab-icon {
-    font-size: 1rem;
+    width: 1rem;
+    height: 1rem;
   }
 
   /* Skills responsive for very small screens */
@@ -676,7 +681,8 @@
   }
 
   .category-icon {
-    font-size: 1.3rem;
+    width: 1.3rem;
+    height: 1.3rem;
     padding: 0.4rem;
   }
 

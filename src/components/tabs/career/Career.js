@@ -96,12 +96,12 @@ const educationData = [
 const skillsData = [
   {
     category: "Languages",
-    icon: "💻",
+    icon: "code",
     skills: ["Java", "Go", "Python", "JavaScript", "TypeScript", "SQL", "C++", "Bash"],
   },
   {
     category: "Frameworks",
-    icon: "🧩",
+    icon: "layers",
     skills: [
       "Spring Boot",
       "React",
@@ -112,12 +112,12 @@ const skillsData = [
   },
   {
     category: "Databases",
-    icon: "🗄️",
+    icon: "database",
     skills: ["MySQL", "PostgreSQL", "Cassandra", "MongoDB", "Redis"],
   },
   {
     category: "Infrastructure",
-    icon: "⚙️",
+    icon: "server",
     skills: [
       "Nginx",
       "Docker",
@@ -130,15 +130,88 @@ const skillsData = [
   },
   {
     category: "Tools",
-    icon: "🛠️",
+    icon: "tool",
     skills: ["Git", "Liquibase", "Locust", "Prometheus", "Coroot", "Tailwind CSS", "Redux"],
   },
   {
     category: "Communication & Delivery",
-    icon: "📡",
+    icon: "radio",
     skills: ["REST", "WebSocket/STOMP", "JWT", "HLS", "RTMP"],
   },
 ];
+
+const ICON_PATHS = {
+  zap: <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />,
+  briefcase: (
+    <>
+      <rect x="2" y="7" width="20" height="14" rx="2" />
+      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+    </>
+  ),
+  graduation: (
+    <>
+      <path d="M22 10L12 5 2 10l10 5 10-5z" />
+      <path d="M6 12v5c3 2 9 2 12 0v-5" />
+    </>
+  ),
+  code: (
+    <>
+      <polyline points="16 18 22 12 16 6" />
+      <polyline points="8 6 2 12 8 18" />
+    </>
+  ),
+  layers: (
+    <>
+      <polygon points="12 2 2 7 12 12 22 7 12 2" />
+      <polyline points="2 17 12 22 22 17" />
+      <polyline points="2 12 12 17 22 12" />
+    </>
+  ),
+  database: (
+    <>
+      <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+    </>
+  ),
+  server: (
+    <>
+      <rect x="2" y="2" width="20" height="8" rx="2" />
+      <rect x="2" y="14" width="20" height="8" rx="2" />
+      <line x1="6" y1="6" x2="6.01" y2="6" />
+      <line x1="6" y1="18" x2="6.01" y2="18" />
+    </>
+  ),
+  tool: (
+    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+  ),
+  radio: (
+    <>
+      <circle cx="12" cy="12" r="2" />
+      <path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+    </>
+  ),
+};
+
+const Icon = ({ name, className }) => (
+  <svg
+    className={className}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    {ICON_PATHS[name]}
+  </svg>
+);
+
+Icon.propTypes = {
+  name: PropTypes.string.isRequired,
+  className: PropTypes.string,
+};
 
 const ExperienceCard = ({ experience, isFeatured = false }) => {
   return (
@@ -194,7 +267,7 @@ const SkillCategory = ({ skillCategory, isFeatured = false }) => {
   return (
     <div className={`skill-category-card ${isFeatured ? "featured" : ""}`}>
       <div className="skill-category-header">
-        <span className="category-icon">{skillCategory.icon}</span>
+        <Icon name={skillCategory.icon} className="category-icon" />
         <h3 className="category-title">{skillCategory.category}</h3>
       </div>
       <div className="career-skills-grid">
@@ -225,7 +298,7 @@ export const Career = () => {
             className={`tab-button ${activeTab === "skills" ? "active" : ""}`}
             onClick={() => setActiveTab("skills")}
           >
-            <span className="tab-icon">💻</span>
+            <Icon name="zap" className="tab-icon" />
             <span>Skills</span>
           </button>
           <button
@@ -234,7 +307,7 @@ export const Career = () => {
             }`}
             onClick={() => setActiveTab("experience")}
           >
-            <span className="tab-icon">💼</span>
+            <Icon name="briefcase" className="tab-icon" />
             <span>Work Experience</span>
           </button>
           <button
@@ -243,7 +316,7 @@ export const Career = () => {
             }`}
             onClick={() => setActiveTab("education")}
           >
-            <span className="tab-icon">🎓</span>
+            <Icon name="graduation" className="tab-icon" />
             <span>Education</span>
           </button>
         </div>
